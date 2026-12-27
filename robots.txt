@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quluqulu117-afk.github.io/sitemap.xml
